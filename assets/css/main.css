@@ -223,6 +223,9 @@ mark.todo { background: #ffe14d; color: #111; padding: 0 0.25em; font-size: 0.9e
 .identity-list dd { color: #3a3935; }
 .cta { text-align: center; display: grid; justify-items: center; gap: 1.5rem; }
 
+.notfound { min-height: 70svh; align-content: center; }
+.notfound .emblem { margin: 0; }
+
 /* ---------- Legal page ---------- */
 .legal { max-width: 50rem; padding-bottom: clamp(3rem, 7vw, 6rem); }
 .legal h2 { font-size: 1.4rem; margin: 2.25rem 0 0.75rem; }
