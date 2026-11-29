@@ -11,7 +11,7 @@ En ligne : https://gus-and-co.com · Instagram : https://www.instagram.com/gusan
 - Le site ne vend pas directement : « Acheter » renvoie vers la boutique Shopify, un produit par coloris :
   `https://drgj8a-g1.myshopify.com/products/bonnet-blanc-noir` (Blanc / Noir) et `…/products/bonnet-noir-et-blanc` (Noir / Blanc).
 - Une seule personne maintient le site. **Il est en production : `main` = ce qui est en ligne.**
-- La v2 est en ligne derrière un écran d'attente jusqu'au **1er décembre 2026 à 20 h** (heure de Paris). **La v3 (branche locale `feat/redesign-v3`) ne doit pas être fusionnée avant cette heure** : elle n'a plus d'écran d'attente.
+- **La v3 doit apparaître le 1er décembre 2026 à 20 h** (heure de Paris), avec le drop des bonnets : publiée à l'avance, elle se dévoile toute seule (voir « Drop et écran d'attente »). Tant que `feat/redesign-v3` n'est pas fusionnée, c'est la v2 qui apparaîtrait.
 
 ## Stack
 
@@ -35,7 +35,7 @@ assets/img/brand/              Logo (SVG, PNG pour les données structurées), e
 assets/img/landscapes/         Paysages de montagne, <nom>-<largeur>.jpg
 assets/img/products/<produit>/ Photos produit, plus une variante -640 pour srcset
 assets/img/og-cover.jpg        Image de partage réseaux sociaux (1200×630)
-assets/video/                  Film de la campagne (hero-campaign) et son image d'attente
+assets/video/                  Film de la campagne (hero-campaign), film de l'écran d'attente (standby), images d'attente
 archive/                       Assets inutilisés conservés, NON publiés
 CNAME, google*.html            Domaine personnalisé, vérification Google Search Console
 _config.yml                    Config Jekyll de GitHub Pages (fichiers exclus de la publication)
@@ -49,6 +49,14 @@ Les pages HTML restent à la racine : leurs URL sont publiques (liens partagés,
 - Paysages en couleur, un peu désaturés (`.scape`) ; produit en noir et blanc (`.bw`). Rouge de la marque en accent discret (`--red`).
 - Ne pas copier un site existant (logo, textes, mise en page à l'identique) ; pas de faux montages du bonnet dans un paysage.
 - Éviter de répéter une même photo sur une page.
+
+## Drop et écran d'attente
+
+- `assets/js/drop.js`, chargé dans le `<head>` de chaque page, contient **la seule définition de l'heure du drop** (`DROP_AT`).
+- Avant cette heure, selon `<html data-standby>` : `screen` (accueil) montre l'écran d'attente ; `redirect` (Bonnets, fiche produit, L'histoire) renvoie vers l'accueil ; sans attribut (mentions légales, 404), la page s'affiche.
+- À l'heure du drop, `main.js` retire l'écran d'attente sans recharger la page.
+- `?apercu` montre le vrai site avant l'heure (mémorisé pour l'onglet). Sur `localhost`, l'écran d'attente est ignoré ; `?attente` permet de le tester.
+- Après le drop : PR de nettoyage (bloc `.standby`, styles, code du compte à rebours, `data-standby`, `standby.mp4`).
 
 ## Lancer en local
 
@@ -71,7 +79,7 @@ Puis http://localhost:8000. Après un déplacement de fichiers, recharger sans c
 - Noms de fichiers : anglais, minuscules, kebab-case. Photos : `assets/img/products/<produit>/<produit>-<description>.jpeg`.
 - Chemins relatifs sans `/` initial (`assets/css/main.css`), sauf dans `404.html`, servie à n'importe quelle adresse.
 - Tout le CSS dans `main.css` ; pas de `<style>` ni d'attribut `style` dans les pages.
-- Les liens vers `main.css` et `main.js` portent un numéro de version (`?v=3.0.1`) : le changer dans les 6 pages (404 comprise) à chaque modification de ces fichiers, sinon navigateurs et Cloudflare peuvent servir l'ancienne version jusqu'à 10 min.
+- Les liens vers `main.css`, `main.js` et `drop.js` portent un numéro de version (`?v=3.0.2`) : le changer dans les 6 pages (404 comprise) à chaque modification de ces fichiers, sinon navigateurs et Cloudflare peuvent servir l'ancienne version jusqu'à 10 min.
 - JS : un seul `main.js`, sans dépendance ; tout bloc propre à une page commence par vérifier que ses éléments existent.
 - En-tête et pied de page sont copiés dans chaque page : toute modification doit être reportée dans les 6 pages.
 - Si une bibliothèque CDN devient nécessaire : version exacte, jamais `latest`.
