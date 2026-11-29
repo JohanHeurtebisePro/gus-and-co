@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-standby="screen">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -7,9 +7,9 @@
     <meta name="description" content="Gus&amp;Co, marque française inspirée par la montagne et le voyage. Premier modèle : un bonnet en maille, en deux coloris, à 20 €.">
     <link rel="canonical" href="https://gus-and-co.com/">
     <meta name="theme-color" content="#ffffff">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=3.0.1">
-    <link rel="icon" type="image/png" sizes="192x192" href="assets/img/brand/favicon.png?v=3.0.1">
-    <link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png?v=3.0.1">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=3.0.2">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/img/brand/favicon.png?v=3.0.2">
+    <link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png?v=3.0.2">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Gus&amp;Co">
     <meta property="og:locale" content="fr_FR">
@@ -23,8 +23,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Space+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/main.css?v=3.0.1">
-    <script>document.documentElement.classList.add('js');</script>
+    <link rel="stylesheet" href="assets/css/main.css?v=3.0.2">
+    <script src="assets/js/drop.js?v=3.0.2"></script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -40,6 +40,29 @@
 <body>
 
     <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <div class="standby">
+        <video class="standby-video" data-src="assets/video/standby.mp4" poster="assets/video/standby-poster.jpg"
+               muted loop playsinline preload="none" aria-hidden="true"></video>
+        <header class="standby-top">
+            <img class="standby-logo" src="assets/img/brand/logo-wordmark.svg" alt="Gus&amp;Co" width="1224" height="258">
+            <span class="standby-label">Bientôt de nouveau disponible</span>
+        </header>
+        <div></div>
+        <section class="standby-bottom" aria-labelledby="standby-title">
+            <h2 id="standby-title" class="standby-title">Nouveau drop · 1er décembre, 20 h</h2>
+            <div class="countdown" role="timer" aria-label="Temps restant avant le drop">
+                <div><strong data-d>--</strong><span>Jours</span></div>
+                <div><strong data-h>--</strong><span>Heures</span></div>
+                <div><strong data-m>--</strong><span>Min</span></div>
+                <div><strong data-s>--</strong><span>Sec</span></div>
+            </div>
+            <div class="standby-foot">
+                <span class="standby-label">Shine like a star, live with your heart</span>
+                <a class="standby-link" href="https://www.instagram.com/gusandcobrand/" rel="noopener">Suivre le drop sur Instagram ↗</a>
+            </div>
+        </section>
+    </div>
 
     <header class="site-header" data-overlay>
         <a class="brand" href="index.html"><img src="assets/img/brand/logo-wordmark.svg" alt="Gus&amp;Co, retour à l'accueil" width="1224" height="258"></a>
@@ -184,6 +207,6 @@
         </div>
     </footer>
 
-    <script src="assets/js/main.js?v=3.0.1"></script>
+    <script src="assets/js/main.js?v=3.0.2"></script>
 </body>
 </html>
