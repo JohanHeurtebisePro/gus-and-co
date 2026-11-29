@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="fr" data-standby="redirect">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Le bonnet · Gus&amp;Co</title>
     <meta name="description" content="Le bonnet Gus&amp;Co : maille 50 % laine, 50 % acrylique anti-boulochage, slogan tricoté, taille unique. Blanc / noir ou noir / blanc, 20 €.">
     <link rel="canonical" href="https://gus-and-co.com/product-bonnet.html">
-    <meta name="theme-color" content="#0f0f0f">
+    <meta name="theme-color" content="#ffffff">
     <link rel="icon" type="image/png" href="assets/img/brand/favicon.png">
     <link rel="apple-touch-icon" href="assets/img/brand/favicon.png">
     <meta property="og:type" content="product">
@@ -22,8 +22,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Space+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/main.css?v=2.0.4">
-    <script src="assets/js/drop.js?v=2.0.4"></script>
+    <link rel="stylesheet" href="assets/css/main.css?v=3.0.0">
+    <script>document.documentElement.classList.add('js');</script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -33,7 +33,7 @@
       "description": "Bonnet en maille, 50 % laine, 50 % acrylique anti-boulochage, slogan tricoté. Taille unique.",
       "image": [
         "https://gus-and-co.com/assets/img/products/bonnet/bonnet-coloris.jpeg",
-        "https://gus-and-co.com/assets/img/products/bonnet/bonnet-message.jpeg"
+        "https://gus-and-co.com/assets/img/products/bonnet/bonnet-noir-face.jpeg"
       ],
       "offers": [
         { "@type": "Offer", "name": "Blanc / Noir", "price": "20.00", "priceCurrency": "EUR", "url": "https://drgj8a-g1.myshopify.com/products/bonnet-blanc-noir" },
@@ -44,130 +44,144 @@
 </head>
 <body>
 
-    <div class="announce" data-drop>
-        <p data-drop-before>Nouveau drop le 1er décembre à 20 h</p>
-        <p data-drop-after hidden><a href="product-bonnet.html">Nouveau drop disponible · Voir le bonnet →</a></p>
-    </div>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
 
-    <header class="site-header" data-solid>
+    <header class="site-header">
         <a class="brand" href="index.html"><img src="assets/img/brand/logo-wordmark.png" alt="Gus&amp;Co, retour à l'accueil" width="640" height="147"></a>
         <nav class="site-nav" aria-label="Navigation principale">
-            <a href="index.html#bonnet">Le bonnet</a>
+            <a href="produits.html" aria-current="page">Bonnets</a>
             <a href="histoire.html">L'histoire</a>
-            <a href="produits.html">Shop</a>
+            <a href="https://www.instagram.com/gusandcobrand/" rel="noopener">Instagram</a>
         </nav>
     </header>
 
-    <main class="page">
+    <main id="contenu" class="page">
         <div class="container product">
 
             <div class="product-gallery" data-lightbox>
-                <button type="button" data-photo-colorway="blanc" aria-label="Agrandir la photo : bonnet blanc / noir">
-                    <img src="assets/img/products/bonnet/bonnet-coloris.jpeg" alt="Bonnet blanc à inscriptions noires, porté de face" width="1288" height="1288">
+                <button type="button" data-photo="blanc" aria-label="Agrandir la photo : bonnet blanc de face">
+                    <img class="bw" src="assets/img/products/bonnet/bonnet-coloris.jpeg" srcset="assets/img/products/bonnet/bonnet-coloris-640.jpeg 640w, assets/img/products/bonnet/bonnet-coloris.jpeg 1200w" sizes="(max-width: 900px) 86vw, 60vw" alt="Bonnet blanc à inscriptions noires, porté de face" width="1200" height="1200">
                 </button>
-                <button type="button" data-photo-colorway="noir" aria-label="Agrandir la photo : bonnet noir / blanc">
-                    <img src="assets/img/products/bonnet/bonnet-message.jpeg" alt="Bonnet noir à inscriptions blanches, vu de dos" width="1288" height="1288">
+                <button type="button" data-photo="noir" aria-label="Agrandir la photo : bonnet noir de face">
+                    <img class="bw" src="assets/img/products/bonnet/bonnet-noir-face.jpeg" srcset="assets/img/products/bonnet/bonnet-noir-face-640.jpeg 640w, assets/img/products/bonnet/bonnet-noir-face.jpeg 1200w" sizes="(max-width: 900px) 86vw, 60vw" alt="Bonnet noir porté de face : l'emblème et « Gus and Co »" width="1200" height="1803">
                 </button>
-                <button type="button" aria-label="Agrandir la photo : détail du bonnet noir">
-                    <img src="assets/img/products/bonnet/bonnet-jacquard.jpeg" alt="Détail du bonnet noir : « Gus and Co » tricoté dans la maille" width="1288" height="1288" loading="lazy">
+                <button type="button" data-photo="blanc" aria-label="Agrandir la photo : bonnet blanc de dos">
+                    <img class="bw" src="assets/img/products/bonnet/bonnet-blanc-dos.jpeg" srcset="assets/img/products/bonnet/bonnet-blanc-dos-640.jpeg 640w, assets/img/products/bonnet/bonnet-blanc-dos.jpeg 1200w" sizes="(max-width: 900px) 86vw, 32vw" alt="Bonnet blanc vu de dos : l'emblème et « Gus and Co »" width="1200" height="1200" loading="lazy">
                 </button>
-                <button type="button" aria-label="Agrandir la photo : slogan du bonnet blanc">
-                    <img src="assets/img/products/bonnet/bonnet-slogan.jpeg" alt="Bonnet blanc : « Shine like a star, live with your heart » tricoté dans la maille" width="1288" height="1936" loading="lazy">
+                <button type="button" data-photo="blanc" aria-label="Agrandir la photo : slogan du bonnet blanc">
+                    <img class="bw" src="assets/img/products/bonnet/bonnet-slogan.jpeg" srcset="assets/img/products/bonnet/bonnet-slogan-640.jpeg 640w, assets/img/products/bonnet/bonnet-slogan.jpeg 1200w" sizes="(max-width: 900px) 86vw, 32vw" alt="Bonnet blanc : « Shine like a star, live with your heart » tricoté dans la maille" width="1200" height="1803" loading="lazy">
                 </button>
-                <button type="button" aria-label="Agrandir la photo : les deux coloris">
-                    <img src="assets/img/products/bonnet/bonnet-cover.jpeg" alt="Les deux coloris : bonnet noir porté, bonnet blanc à la main" width="1288" height="1288" loading="lazy">
+                <button type="button" data-photo="noir" aria-label="Agrandir la photo : slogan du bonnet noir">
+                    <img class="bw" src="assets/img/products/bonnet/bonnet-noir-slogan.jpeg" srcset="assets/img/products/bonnet/bonnet-noir-slogan-640.jpeg 640w, assets/img/products/bonnet/bonnet-noir-slogan.jpeg 1200w" sizes="(max-width: 900px) 86vw, 32vw" alt="Bonnet noir vu de côté : le slogan tricoté dans la maille" width="1200" height="1200" loading="lazy">
                 </button>
-                <button type="button" aria-label="Agrandir la photo : les bonnets à la réception">
-                    <img src="assets/img/products/bonnet/bonnet-atelier.jpeg" alt="Les premiers bonnets des deux coloris, encore dans leurs sachets" width="1380" height="1380" loading="lazy">
+                <button type="button" data-photo="noir" aria-label="Agrandir la photo : bonnet noir de dos">
+                    <img class="bw" src="assets/img/products/bonnet/bonnet-message.jpeg" srcset="assets/img/products/bonnet/bonnet-message-640.jpeg 640w, assets/img/products/bonnet/bonnet-message.jpeg 1200w" sizes="(max-width: 900px) 86vw, 32vw" alt="Bonnet noir vu de dos : « Gus and Co » et l'emblème" width="1200" height="1200" loading="lazy">
                 </button>
-                <button type="button" aria-label="Agrandir la photo : séance photo">
-                    <img src="assets/img/products/bonnet/bonnet-shooting.jpeg" alt="Séance photo des premiers bonnets, dans une pièce sous les toits" width="1512" height="1512" loading="lazy">
+                <button type="button" data-photo="both" aria-label="Agrandir la photo : les deux coloris">
+                    <img class="bw" src="assets/img/products/bonnet/bonnet-cover.jpeg" srcset="assets/img/products/bonnet/bonnet-cover-640.jpeg 640w, assets/img/products/bonnet/bonnet-cover.jpeg 1200w" sizes="(max-width: 900px) 86vw, 32vw" alt="Les deux coloris : bonnet noir porté, bonnet blanc à la main" width="1200" height="1200" loading="lazy">
+                </button>
+                <button type="button" data-photo="both" aria-label="Agrandir la photo : les bonnets dans leurs sachets">
+                    <img class="bw" src="assets/img/products/bonnet/bonnet-atelier.jpeg" srcset="assets/img/products/bonnet/bonnet-atelier-640.jpeg 640w, assets/img/products/bonnet/bonnet-atelier.jpeg 1100w" sizes="(max-width: 900px) 86vw, 32vw" alt="Les premiers bonnets des deux coloris, encore dans leurs sachets" width="1100" height="1100" loading="lazy">
                 </button>
             </div>
 
             <div class="product-panel">
                 <div>
-                    <p class="meta">Gus&amp;Co · Premier modèle</p>
                     <h1>Le bonnet</h1>
-                    <p class="price">20,00 €</p>
+                    <p class="lede">Le premier modèle Gus&amp;Co. D'un côté, le slogan tricoté dans la maille ; de l'autre, « Gus and Co » et l'emblème, moitié étoile, moitié cœur.</p>
                 </div>
 
+                <p class="price">20 €</p>
+
                 <fieldset class="colorway-picker" data-colorway-picker>
-                    <legend class="meta">Coloris : <span id="colorway-name">Blanc / Noir</span></legend>
+                    <legend>Coloris : <span id="colorway-name">Blanc / Noir</span></legend>
                     <div class="swatches">
-                        <button type="button" class="swatch" aria-pressed="true"
-                                data-colorway="blanc" data-name="Blanc / Noir"
-                                data-url="https://drgj8a-g1.myshopify.com/products/bonnet-blanc-noir">
+                        <button type="button" class="swatch" aria-pressed="true" data-colorway="blanc" data-name="Blanc / Noir" data-url="https://drgj8a-g1.myshopify.com/products/bonnet-blanc-noir">
                             <span class="swatch-dot swatch-dot--white" aria-hidden="true"></span>Blanc / Noir
                         </button>
-                        <button type="button" class="swatch" aria-pressed="false"
-                                data-colorway="noir" data-name="Noir / Blanc"
-                                data-url="https://drgj8a-g1.myshopify.com/products/bonnet-noir-et-blanc">
+                        <button type="button" class="swatch" aria-pressed="false" data-colorway="noir" data-name="Noir / Blanc" data-url="https://drgj8a-g1.myshopify.com/products/bonnet-noir-et-blanc">
                             <span class="swatch-dot swatch-dot--black" aria-hidden="true"></span>Noir / Blanc
                         </button>
                     </div>
                 </fieldset>
 
                 <div>
-                    <a id="buy-link" class="btn btn-light btn-block" href="https://drgj8a-g1.myshopify.com/products/bonnet-blanc-noir" target="_blank" rel="noopener">
-                        Acheter · <span data-buy-label>Blanc / Noir</span> ↗
-                    </a>
-                    <p class="note meta">Commande et paiement sur notre boutique Shopify.</p>
+                    <a id="buy-link" class="btn btn-dark btn-block" href="https://drgj8a-g1.myshopify.com/products/bonnet-blanc-noir" target="_blank" rel="noopener"><span>Acheter en <span data-buy-label>Blanc / Noir</span></span></a>
+                    <p class="note meta">Commande et paiement sur notre boutique Shopify (nouvel onglet).</p>
                     <noscript><p class="note meta">Coloris Noir / Blanc : <a href="https://drgj8a-g1.myshopify.com/products/bonnet-noir-et-blanc">l'acheter ici</a>.</p></noscript>
                 </div>
 
-                <div class="prose">
-                    <p>Notre premier modèle. D'un côté, le slogan de la marque tricoté dans la maille ; de l'autre, « Gus and Co » et un cœur.</p>
-                    <p>Deux coloris inversés : blanc à motifs noirs, ou noir à motifs blancs.</p>
+                <div class="details">
+                    <details open><summary>Matière et entretien</summary><p>50 % laine, 50 % acrylique anti-boulochage. Lavage à la main à l'eau froide, sans frotter ni essorer. Séchage à plat, pas de sèche-linge.</p></details>
+                    <details><summary>Taille et fabrication</summary><p>Taille unique. Fabriqué en Chine pour Gus&amp;Co, marque française.</p></details>
+                    <details><summary>Livraison</summary><p>Envoi avec suivi. Délais et tarifs indiqués sur la boutique.</p></details>
+                    <details><summary>Retours</summary><p>14 jours pour changer d'avis après réception. Écrivez-nous sur <a href="https://www.instagram.com/gusandcobrand/" rel="noopener">Instagram</a> pour organiser le retour.</p></details>
                 </div>
-
-                <dl class="specs">
-                    <div><dt>Taille</dt><dd>Unique</dd></div>
-                    <div><dt>Matière</dt><dd>50 % laine, 50 % acrylique anti-boulochage</dd></div>
-                    <div><dt>Fabrication</dt><dd>Chine, pour Gus&amp;Co, marque française</dd></div>
-                    <div><dt>Entretien</dt><dd>Lavage à la main à l'eau froide, sans frotter ni essorer. Séchage à plat, pas de sèche-linge.</dd></div>
-                    <div><dt>Livraison</dt><dd>Envoi avec suivi. Délais et tarifs indiqués sur la boutique.</dd></div>
-                    <div><dt>Retours</dt><dd>14 jours pour changer d'avis après réception, via Instagram</dd></div>
-                </dl>
             </div>
         </div>
 
-        <section class="section slogan-band" aria-label="Slogan">
-            <p class="display reveal">Shine like a star,<br>live with your heart.</p>
+        <section class="band" aria-label="Slogan">
+            <img class="scape" src="assets/img/landscapes/torrent-wide-1800.jpg" srcset="assets/img/landscapes/torrent-wide-1000.jpg 1000w, assets/img/landscapes/torrent-wide-1800.jpg 1800w" sizes="100vw" alt="Petit pont et rochers enneigés au bord d'un torrent" width="1800" height="833" loading="lazy">
+            <div class="overlay"><p class="display quote">Shine like a star,<br>live with your heart.</p></div>
+        </section>
+
+        <section class="section" aria-labelledby="other-title">
+            <div class="container">
+                <div class="section-head"><div><h2 id="other-title">L'autre coloris</h2><hr class="rule"></div></div>
+                <div class="card-grid">
+                    <div data-other="blanc" hidden>
+                    <a class="card" href="product-bonnet.html#blanc">
+                        <div class="card-media">
+                            <img class="bw" src="assets/img/products/bonnet/bonnet-coloris.jpeg" srcset="assets/img/products/bonnet/bonnet-coloris-640.jpeg 640w, assets/img/products/bonnet/bonnet-coloris.jpeg 1200w" sizes="(max-width: 1440px) 50vw, 700px" alt="Bonnet blanc à inscriptions noires, porté de face" width="1200" height="1200" loading="lazy">
+                            <img class="bw card-alt" src="assets/img/products/bonnet/bonnet-blanc-dos.jpeg" srcset="assets/img/products/bonnet/bonnet-blanc-dos-640.jpeg 640w, assets/img/products/bonnet/bonnet-blanc-dos.jpeg 1200w" sizes="(max-width: 1440px) 50vw, 700px" alt="" width="1200" height="1200" loading="lazy">
+                        </div>
+                        <div class="card-info"><h3>Le bonnet · Blanc / Noir</h3><span class="meta">Taille unique</span><strong>20 €</strong></div>
+                    </a>
+                    </div>
+                    <div data-other="noir">
+                    <a class="card" href="product-bonnet.html#noir">
+                        <div class="card-media">
+                            <img class="bw" src="assets/img/products/bonnet/bonnet-noir-face.jpeg" srcset="assets/img/products/bonnet/bonnet-noir-face-640.jpeg 640w, assets/img/products/bonnet/bonnet-noir-face.jpeg 1200w" sizes="(max-width: 1440px) 50vw, 700px" alt="Bonnet noir à inscriptions blanches, porté de face" width="1200" height="1803" loading="lazy">
+                            <img class="bw card-alt" src="assets/img/products/bonnet/bonnet-noir-slogan.jpeg" srcset="assets/img/products/bonnet/bonnet-noir-slogan-640.jpeg 640w, assets/img/products/bonnet/bonnet-noir-slogan.jpeg 1200w" sizes="(max-width: 1440px) 50vw, 700px" alt="" width="1200" height="1200" loading="lazy">
+                        </div>
+                        <div class="card-info"><h3>Le bonnet · Noir / Blanc</h3><span class="meta">Taille unique</span><strong>20 €</strong></div>
+                    </a>
+                    </div>
+                    <div class="card-media"><img class="scape" src="assets/img/landscapes/summit-tall-1080.jpg" alt="Sommet enneigé sous un ciel gris" width="1080" height="1440" loading="lazy"></div>
+                </div>
+            </div>
         </section>
     </main>
 
     <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photos du bonnet" hidden>
         <div class="lightbox-bar">
-            <span class="meta" data-counter></span>
+            <span class="meta" data-counter aria-live="polite"></span>
             <button type="button" data-close>Fermer</button>
         </div>
         <div class="lightbox-stage"><img src="data:," alt=""></div>
         <div class="lightbox-nav">
-            <button type="button" data-prev>← Précédente</button>
-            <button type="button" data-next>Suivante →</button>
+            <button type="button" data-prev>Précédente</button>
+            <button type="button" data-next>Suivante</button>
         </div>
     </div>
 
     <footer class="site-footer">
         <div class="container">
-            <div class="footer-top">
-                <div class="footer-brand">
-                    <img src="assets/img/brand/logo-wordmark.png" alt="Gus&amp;Co" width="640" height="147" loading="lazy">
-                    <p class="meta">Shine like a star, live with your heart.</p>
-                </div>
-                <ul class="footer-links">
-                    <li><a href="produits.html">Shop</a></li>
-                    <li><a href="product-bonnet.html" aria-current="page">Le bonnet</a></li>
-                    <li><a href="histoire.html">L'histoire</a></li>
-                    <li><a href="https://www.instagram.com/gusandcobrand/" rel="noopener">Instagram ↗</a></li>
-                    <li><a href="mentions-legales.html">Mentions légales</a></li>
-                </ul>
+            <div class="footer-mark">
+                <img class="emblem" src="assets/img/brand/emblem.png" alt="" width="387" height="415" loading="lazy">
+                <img class="wordmark" src="assets/img/brand/logo-wordmark.png" alt="Gus&amp;Co" width="640" height="147" loading="lazy">
+                <p>Shine like a star, live with your heart.</p>
             </div>
-            <p class="footer-bottom meta">© 2026 Gus&amp;Co</p>
+            <ul class="footer-links">
+                <li><a href="produits.html" aria-current="page">Bonnets</a></li>
+                <li><a href="histoire.html">L'histoire</a></li>
+                <li><a href="https://www.instagram.com/gusandcobrand/" rel="noopener">Instagram</a></li>
+                <li><a href="mentions-legales.html">Mentions légales</a></li>
+            </ul>
+            <p class="footer-bottom">© 2026 Gus&amp;Co</p>
         </div>
     </footer>
 
-    <script src="assets/js/main.js?v=2.0.4"></script>
+    <script src="assets/js/main.js?v=3.0.0"></script>
 </body>
 </html>
