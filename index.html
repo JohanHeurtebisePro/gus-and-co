@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-<html lang="fr" data-standby="screen">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Gus&amp;Co · Shine like a star, live with your heart</title>
-    <meta name="description" content="Gus&amp;Co, marque de streetwear indépendante. Premier modèle : un bonnet en maille, en deux coloris, à 20 €.">
+    <meta name="description" content="Gus&amp;Co, marque française inspirée par la montagne et le voyage. Premier modèle : un bonnet en maille, en deux coloris, à 20 €.">
     <link rel="canonical" href="https://gus-and-co.com/">
-    <meta name="theme-color" content="#0f0f0f">
+    <meta name="theme-color" content="#ffffff">
     <link rel="icon" type="image/png" href="assets/img/brand/favicon.png">
     <link rel="apple-touch-icon" href="assets/img/brand/favicon.png">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Gus&amp;Co">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:title" content="Gus&amp;Co · Shine like a star, live with your heart">
-    <meta property="og:description" content="Marque de streetwear indépendante. Premier modèle : le bonnet, en deux coloris.">
+    <meta property="og:description" content="Marque française inspirée par la montagne et le voyage. Premier modèle : le bonnet, en deux coloris.">
     <meta property="og:url" content="https://gus-and-co.com/">
     <meta property="og:image" content="https://gus-and-co.com/assets/img/og-cover.jpg">
     <meta property="og:image:width" content="1200">
@@ -22,8 +22,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Space+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/main.css?v=2.0.4">
-    <script src="assets/js/drop.js?v=2.0.4"></script>
+    <link rel="stylesheet" href="assets/css/main.css?v=3.0.0">
+    <script>document.documentElement.classList.add('js');</script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -38,117 +38,129 @@
 </head>
 <body>
 
-    <div class="standby">
-        <video class="standby-video" data-src="assets/video/hero.mp4" poster="assets/video/hero-poster.jpg"
-               muted loop playsinline preload="none" aria-hidden="true"></video>
-        <header class="standby-top">
-            <img class="standby-logo" src="assets/img/brand/logo-wordmark.png" alt="Gus&amp;Co" width="640" height="147">
-            <span class="standby-label">Bientôt de nouveau disponible</span>
-        </header>
-        <div></div>
-        <section class="standby-bottom" aria-labelledby="standby-title">
-            <h1 id="standby-title" class="standby-title">Nouveau drop · 1er décembre, 20 h</h1>
-            <div class="countdown" role="timer" aria-label="Temps restant avant le drop">
-                <div><strong data-d>--</strong><span>Jours</span></div>
-                <div><strong data-h>--</strong><span>Heures</span></div>
-                <div><strong data-m>--</strong><span>Min</span></div>
-                <div><strong data-s>--</strong><span>Sec</span></div>
-            </div>
-            <div class="standby-foot">
-                <span class="standby-label">Shine like a star, live with your heart</span>
-                <a class="standby-link" href="https://www.instagram.com/gusandcobrand/" rel="noopener">Suivre le drop sur Instagram ↗</a>
-            </div>
-        </section>
-    </div>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
 
-    <div class="announce" data-drop>
-        <p data-drop-before>Nouveau drop le 1er décembre à 20 h</p>
-        <p data-drop-after hidden><a href="product-bonnet.html">Nouveau drop disponible · Voir le bonnet →</a></p>
-    </div>
-
-    <header class="site-header">
+    <header class="site-header" data-overlay>
         <a class="brand" href="index.html"><img src="assets/img/brand/logo-wordmark.png" alt="Gus&amp;Co, retour à l'accueil" width="640" height="147"></a>
         <nav class="site-nav" aria-label="Navigation principale">
-            <a href="#bonnet">Le bonnet</a>
+            <a href="produits.html">Bonnets</a>
             <a href="histoire.html">L'histoire</a>
-            <a href="produits.html">Shop</a>
+            <a href="https://www.instagram.com/gusandcobrand/" rel="noopener">Instagram</a>
         </nav>
     </header>
 
-    <main>
-        <section class="hero" aria-label="Film de présentation Gus&amp;Co">
-            <video class="hero-video" src="assets/video/hero-campaign.mp4" poster="assets/video/hero-campaign-poster.jpg"
-                   autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
-            <div class="hero-shade"></div>
-            <div class="hero-bottom">
-                <p class="hero-slogan display">Shine like a star,<br>live with your heart.</p>
-                <a class="btn btn-ghost" href="#bonnet">Voir le bonnet</a>
+    <main id="contenu">
+        <section class="hero">
+            <picture>
+                <source media="(max-aspect-ratio: 4/5)" srcset="assets/img/landscapes/summit-tall-1080.jpg" width="1080" height="1440">
+                <img class="scape" src="assets/img/landscapes/summit-wide-2000.jpg" srcset="assets/img/landscapes/summit-wide-1200.jpg 1200w, assets/img/landscapes/summit-wide-2000.jpg 2000w" sizes="100vw" alt="Sommet enneigé sous un ciel gris, au-dessus d'une prairie" width="2000" height="1125" fetchpriority="high">
+            </picture>
+            <div class="overlay">
+                <h1>Shine like a star,<br>live with your heart.</h1>
+                <div class="btn-row">
+                    <a class="btn btn-ghost" href="product-bonnet.html">Voir le bonnet</a>
+                    <a class="btn btn-ghost" href="histoire.html">L'histoire</a>
+                </div>
             </div>
         </section>
+
+        <div class="duo">
+            <section class="tile tile--photo">
+                <img class="scape" src="assets/img/landscapes/trail-1100.jpg" srcset="assets/img/landscapes/trail-700.jpg 700w, assets/img/landscapes/trail-1100.jpg 1100w" sizes="(max-width: 700px) 100vw, 50vw" alt="Sentier enneigé entre les sapins" width="1100" height="1466" loading="lazy">
+                <div class="overlay">
+                    <h2>Inspiré par la montagne et le voyage</h2>
+                    <a class="btn btn-ghost" href="histoire.html">Lire l'histoire</a>
+                </div>
+            </section>
+            <section class="tile tile--photo">
+                <img class="bw" src="assets/img/products/bonnet/bonnet-noir-slogan.jpeg" srcset="assets/img/products/bonnet/bonnet-noir-slogan-640.jpeg 640w, assets/img/products/bonnet/bonnet-noir-slogan.jpeg 1200w" sizes="(max-width: 700px) 100vw, 50vw" alt="Bonnet noir vu de côté : le slogan tricoté dans la maille" width="1200" height="1200" loading="lazy">
+                <div class="overlay">
+                    <h2>Le bonnet</h2>
+                    <div class="btn-row">
+                        <a class="btn btn-ghost" href="product-bonnet.html#blanc">Blanc / Noir</a>
+                        <a class="btn btn-ghost" href="product-bonnet.html#noir">Noir / Blanc</a>
+                    </div>
+                </div>
+            </section>
+        </div>
 
         <section id="bonnet" class="section">
             <div class="container">
-                <div class="section-head reveal">
-                    <h2>Le bonnet</h2>
-                    <p class="meta">20 € · Taille unique · 2 coloris</p>
+                <div class="section-head">
+                    <div><h2>Deux coloris</h2><hr class="rule"></div>
+                    <a class="link" href="produits.html">Tous les bonnets</a>
                 </div>
                 <div class="card-grid">
-                    <a class="card reveal" href="product-bonnet.html#blanc">
+                    <a class="card" href="product-bonnet.html#blanc">
                         <div class="card-media">
-                            <img src="assets/img/products/bonnet/bonnet-coloris.jpeg" alt="Bonnet blanc à inscriptions noires, porté de face" width="1288" height="1288" loading="lazy">
+                            <img class="bw" src="assets/img/products/bonnet/bonnet-coloris.jpeg" srcset="assets/img/products/bonnet/bonnet-coloris-640.jpeg 640w, assets/img/products/bonnet/bonnet-coloris.jpeg 1200w" sizes="(max-width: 1440px) 50vw, 700px" alt="Bonnet blanc à inscriptions noires, porté de face" width="1200" height="1200" loading="lazy">
+                            <img class="bw card-alt" src="assets/img/products/bonnet/bonnet-blanc-dos.jpeg" srcset="assets/img/products/bonnet/bonnet-blanc-dos-640.jpeg 640w, assets/img/products/bonnet/bonnet-blanc-dos.jpeg 1200w" sizes="(max-width: 1440px) 50vw, 700px" alt="" width="1200" height="1200" loading="lazy">
                         </div>
-                        <div class="card-info"><h3>Blanc / Noir</h3><span class="meta">20 €</span></div>
+                        <div class="card-info"><h3>Le bonnet · Blanc / Noir</h3><span class="meta">Taille unique</span><strong>20 €</strong></div>
                     </a>
-                    <a class="card reveal" href="product-bonnet.html#noir">
+                    <a class="card" href="product-bonnet.html#noir">
                         <div class="card-media">
-                            <img src="assets/img/products/bonnet/bonnet-message.jpeg" alt="Bonnet noir à inscriptions blanches, vu de dos" width="1288" height="1288" loading="lazy">
+                            <img class="bw" src="assets/img/products/bonnet/bonnet-noir-face.jpeg" srcset="assets/img/products/bonnet/bonnet-noir-face-640.jpeg 640w, assets/img/products/bonnet/bonnet-noir-face.jpeg 1200w" sizes="(max-width: 1440px) 50vw, 700px" alt="Bonnet noir à inscriptions blanches, porté de face" width="1200" height="1803" loading="lazy">
+                            <img class="bw card-alt" src="assets/img/products/bonnet/bonnet-noir-slogan.jpeg" srcset="assets/img/products/bonnet/bonnet-noir-slogan-640.jpeg 640w, assets/img/products/bonnet/bonnet-noir-slogan.jpeg 1200w" sizes="(max-width: 1440px) 50vw, 700px" alt="" width="1200" height="1200" loading="lazy">
                         </div>
-                        <div class="card-info"><h3>Noir / Blanc</h3><span class="meta">20 €</span></div>
+                        <div class="card-info"><h3>Le bonnet · Noir / Blanc</h3><span class="meta">Taille unique</span><strong>20 €</strong></div>
                     </a>
-                </div>
-                <div class="section-foot reveal">
-                    <p class="prose">Notre premier modèle. D'un côté, le slogan de la marque tricoté dans la maille ; de l'autre, « Gus and Co » et un cœur. 50 % laine, 50 % acrylique anti-boulochage.</p>
-                    <a class="link-arrow" href="product-bonnet.html">Voir la fiche du bonnet →</a>
                 </div>
             </div>
         </section>
 
-        <section id="histoire" class="section">
-            <div class="container story">
-                <div class="story-media reveal">
-                    <img src="assets/img/products/bonnet/bonnet-shooting.jpeg" alt="Séance photo des premiers bonnets, dans une pièce sous les toits" width="1512" height="1512" loading="lazy">
-                </div>
-                <div class="story-text reveal">
-                    <h2>L'histoire</h2>
-                    <div class="prose">
-                        <p>« GUS&amp;CO, c'est plus qu'une marque : c'est un projet personnel qui me ressemble. » Augustin, fondateur.</p>
-                        <p>Gus&amp;Co est une marque française, créée en 2025. Le premier modèle est un bonnet ; les photos de ce site montrent les premiers exemplaires, tout juste sortis des cartons.</p>
-                    </div>
-                    <p class="story-link"><a class="link-arrow" href="histoire.html">Lire l'histoire →</a></p>
+        <section class="section" aria-labelledby="trio-title">
+            <div class="container">
+                <h2 id="trio-title" class="visually-hidden">La marque</h2>
+                <div class="trio">
+                    <article class="reveal">
+                        <img class="bw" src="assets/img/products/bonnet/bonnet-message.jpeg" srcset="assets/img/products/bonnet/bonnet-message-640.jpeg 640w, assets/img/products/bonnet/bonnet-message.jpeg 1200w" sizes="(max-width: 700px) 100vw, 33vw" alt="Bonnet noir vu de dos : « Gus and Co » et l'emblème tricotés dans la maille" width="1200" height="1200" loading="lazy">
+                        <h3>La maille</h3>
+                        <p>Le slogan, le nom et l'emblème sont tricotés dans la maille. 50 % laine, 50 % acrylique anti-boulochage.</p>
+                        <a class="link" href="product-bonnet.html">Voir le bonnet</a>
+                    </article>
+                    <article class="reveal">
+                        <img class="scape" src="assets/img/landscapes/torrent-1100.jpg" srcset="assets/img/landscapes/torrent-700.jpg 700w, assets/img/landscapes/torrent-1100.jpg 1100w" sizes="(max-width: 700px) 100vw, 33vw" alt="Chemin enneigé et petit pont au bord d'un torrent" width="1100" height="1466" loading="lazy">
+                        <h3>La montagne</h3>
+                        <p>« Un projet de vie, inspiré par la montagne et le voyage, pour le streetwear comme pour le sport. »</p>
+                        <a class="link" href="histoire.html">Lire le manifeste</a>
+                    </article>
+                    <article class="reveal">
+                        <img class="bw" src="assets/img/products/bonnet/bonnet-shooting.jpeg" srcset="assets/img/products/bonnet/bonnet-shooting-640.jpeg 640w, assets/img/products/bonnet/bonnet-shooting.jpeg 1200w" sizes="(max-width: 700px) 100vw, 33vw" alt="Séance photo des premiers bonnets, dans une pièce sous les toits" width="1200" height="1200" loading="lazy">
+                        <h3>Les débuts</h3>
+                        <p>La séance photo des premiers exemplaires, tout juste sortis des cartons.</p>
+                        <a class="link" href="histoire.html">L'histoire</a>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <section class="section section--tight" aria-labelledby="infos-title">
+        <section class="film" aria-label="Film de la campagne Gus&amp;Co">
+            <video data-src="assets/video/hero-campaign.mp4" poster="assets/video/hero-campaign-poster.jpg" width="1166" height="644"
+                   muted loop playsinline preload="none" aria-label="Une personne colle l'affichette Gus&amp;Co sur un mur"></video>
+        </section>
+
+        <div class="duo">
+            <div class="tile">
+                <img class="scape" src="assets/img/landscapes/lake-1100.jpg" srcset="assets/img/landscapes/lake-700.jpg 700w, assets/img/landscapes/lake-1100.jpg 1100w" sizes="(max-width: 700px) 100vw, 50vw" alt="Lac de montagne entouré de rochers, reflet des sommets" width="1100" height="1955" loading="lazy">
+            </div>
+            <section class="tile tile--panel" aria-labelledby="quote-title">
+                <h2 id="quote-title" class="visually-hidden">Le manifeste</h2>
+                <img class="emblem" src="assets/img/brand/emblem.png" alt="" width="387" height="415" loading="lazy">
+                <p class="quote">« GUS&amp;CO, c'est plus qu'une marque : c'est un projet personnel qui me ressemble. »</p>
+                <p class="meta">Augustin, fondateur</p>
+                <a class="link" href="histoire.html">Lire l'histoire</a>
+            </section>
+        </div>
+
+        <section class="section" aria-labelledby="infos-title">
             <div class="container">
                 <h2 id="infos-title" class="visually-hidden">Infos pratiques</h2>
-                <div class="info-grid reveal">
-                    <div>
-                        <h3>Livraison</h3>
-                        <p>Envoi avec suivi. Délais et tarifs indiqués sur notre boutique Shopify au moment de la commande.</p>
-                    </div>
-                    <div>
-                        <h3>Retours</h3>
-                        <p>14 jours pour changer d'avis après réception. Écrivez-nous sur Instagram pour organiser le retour.</p>
-                    </div>
-                    <div>
-                        <h3>Paiement</h3>
-                        <p>Commande et paiement sécurisés sur notre boutique Shopify.</p>
-                    </div>
-                    <div>
-                        <h3>Contact</h3>
-                        <p>Par message sur <a href="https://www.instagram.com/gusandcobrand/" rel="noopener">Instagram</a>.</p>
-                    </div>
+                <div class="info-grid">
+                    <div><h3>Livraison</h3><p>Envoi avec suivi. Délais et tarifs indiqués sur notre boutique Shopify au moment de la commande.</p></div>
+                    <div><h3>Retours</h3><p>14 jours pour changer d'avis après réception. Écrivez-nous sur Instagram pour organiser le retour.</p></div>
+                    <div><h3>Paiement</h3><p>Commande et paiement sécurisés sur notre boutique Shopify.</p></div>
+                    <div><h3>Contact</h3><p>Par message sur <a href="https://www.instagram.com/gusandcobrand/" rel="noopener">Instagram</a>.</p></div>
                 </div>
             </div>
         </section>
@@ -156,23 +168,21 @@
 
     <footer class="site-footer">
         <div class="container">
-            <div class="footer-top">
-                <div class="footer-brand">
-                    <img src="assets/img/brand/logo-wordmark.png" alt="Gus&amp;Co" width="640" height="147" loading="lazy">
-                    <p class="meta">Shine like a star, live with your heart.</p>
-                </div>
-                <ul class="footer-links">
-                    <li><a href="produits.html">Shop</a></li>
-                    <li><a href="product-bonnet.html">Le bonnet</a></li>
-                    <li><a href="histoire.html">L'histoire</a></li>
-                    <li><a href="https://www.instagram.com/gusandcobrand/" rel="noopener">Instagram ↗</a></li>
-                    <li><a href="mentions-legales.html">Mentions légales</a></li>
-                </ul>
+            <div class="footer-mark">
+                <img class="emblem" src="assets/img/brand/emblem.png" alt="" width="387" height="415" loading="lazy">
+                <img class="wordmark" src="assets/img/brand/logo-wordmark.png" alt="Gus&amp;Co" width="640" height="147" loading="lazy">
+                <p>Shine like a star, live with your heart.</p>
             </div>
-            <p class="footer-bottom meta">© 2026 Gus&amp;Co</p>
+            <ul class="footer-links">
+                <li><a href="produits.html">Bonnets</a></li>
+                <li><a href="histoire.html">L'histoire</a></li>
+                <li><a href="https://www.instagram.com/gusandcobrand/" rel="noopener">Instagram</a></li>
+                <li><a href="mentions-legales.html">Mentions légales</a></li>
+            </ul>
+            <p class="footer-bottom">© 2026 Gus&amp;Co</p>
         </div>
     </footer>
 
-    <script src="assets/js/main.js?v=2.0.4"></script>
+    <script src="assets/js/main.js?v=3.0.0"></script>
 </body>
 </html>

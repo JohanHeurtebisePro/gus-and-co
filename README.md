@@ -13,15 +13,17 @@ Le site présente la marque et ses pièces. La vente se fait sur la boutique Sho
 
 ```
 index.html                 Accueil
-produits.html              Shop
+produits.html              Bonnets
 product-bonnet.html        Fiche produit « Le bonnet »
+histoire.html              L'histoire
 mentions-legales.html      Mentions légales
 assets/
   css/main.css             Styles partagés
   js/main.js               Scripts partagés
-  img/brand/               Logo et favicon
+  img/brand/               Logo, emblème et favicon
+  img/landscapes/          Paysages
   img/products/<produit>/  Photos produit
-  video/                   Vidéo de l'accueil
+  video/                   Film de la campagne
 archive/                   Assets non utilisés (non publiés)
 ```
 

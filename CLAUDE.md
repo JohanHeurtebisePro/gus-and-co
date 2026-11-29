@@ -11,28 +11,29 @@ En ligne : https://gus-and-co.com · Instagram : https://www.instagram.com/gusan
 - Le site ne vend pas directement : « Acheter » renvoie vers la boutique Shopify, un produit par coloris :
   `https://drgj8a-g1.myshopify.com/products/bonnet-blanc-noir` (Blanc / Noir) et `…/products/bonnet-noir-et-blanc` (Noir / Blanc).
 - Une seule personne maintient le site. **Il est en production : `main` = ce qui est en ligne.**
-- La v2 du site sort le **1er décembre 2026 à 20 h** (heure de Paris), avec le nouveau drop des bonnets. Elle est publiée à l'avance et se dévoile toute seule (voir « Drop et écran d'attente »).
+- La v2 est en ligne derrière un écran d'attente jusqu'au **1er décembre 2026 à 20 h** (heure de Paris). **La v3 (branche locale `feat/redesign-v3`) ne doit pas être fusionnée avant cette heure** : elle n'a plus d'écran d'attente.
 
 ## Stack
 
 - HTML / CSS / JS natifs, **sans build ni npm**.
-- Aucune bibliothèque JS : `assets/js/main.js` gère l'en-tête, les apparitions au défilement, le sélecteur de coloris et la visionneuse photo.
+- Aucune bibliothèque JS : `assets/js/main.js` gère l'en-tête de l'accueil, les apparitions, le film, le sélecteur de coloris et la visionneuse photo.
 - Google Fonts : Playfair Display (titres) et Space Grotesk (texte, infos), les polices d'origine du site. Logo : image `assets/img/brand/logo-wordmark.png` (à empattements).
 
 ## Structure
 
 ```
-index.html                     Accueil (film, bonnet en 2 coloris, histoire, infos pratiques)
-produits.html                  Shop
-product-bonnet.html            Fiche produit (sélecteur de coloris, galerie + visionneuse)
-histoire.html                  L'histoire : manifeste d'Augustin + sens de l'emblème et du nom
+index.html                     Accueil (paysage, duos, 2 coloris, trio, film, manifeste, infos)
+produits.html                  Bonnets (bandeau paysage + 2 coloris)
+product-bonnet.html            Fiche produit (galerie par coloris, panneau fixe, détails dépliables)
+histoire.html                  Manifeste d'Augustin + sens de l'emblème et du nom
 mentions-legales.html          Mentions légales (obligatoires)
 assets/css/main.css            Styles partagés (variables de thème dans :root)
 assets/js/main.js              JS partagé : chaque bloc vérifie que ses éléments existent
-assets/img/brand/              Logo (logo-wordmark.png), emblème étoile + cœur (emblem.png), favicon
-assets/img/products/<produit>/ Photos produit
+assets/img/brand/              Logo, emblème étoile + cœur, favicon
+assets/img/landscapes/         Paysages de montagne, <nom>-<largeur>.jpg
+assets/img/products/<produit>/ Photos produit, plus une variante -640 pour srcset
 assets/img/og-cover.jpg        Image de partage réseaux sociaux (1200×630)
-assets/video/                  Film d'accueil, films de la campagne d'affichage (campaign-a/b, sans son), images d'attente
+assets/video/                  Film de la campagne (hero-campaign) et son image d'attente
 archive/                       Assets inutilisés conservés, NON publiés
 CNAME, google*.html            Domaine personnalisé, vérification Google Search Console
 _config.yml                    Config Jekyll de GitHub Pages (fichiers exclus de la publication)
@@ -40,14 +41,12 @@ _config.yml                    Config Jekyll de GitHub Pages (fichiers exclus de
 
 Les pages HTML restent à la racine : leurs URL sont publiques (liens partagés, Google). Ne pas les renommer ni les déplacer sans plan de redirection.
 
-## Drop et écran d'attente
+## Direction artistique (v3)
 
-- `assets/js/drop.js`, chargé dans le `<head>` de chaque page, contient **la seule définition de l'heure du drop** (`DROP_AT`).
-- Avant cette heure, selon l'attribut `<html data-standby>` : `screen` (accueil) affiche l'écran d'attente (film + compte à rebours) à la place du site ; `redirect` (Shop, fiche produit) renvoie vers l'accueil ; sans attribut (mentions légales), la page s'affiche normalement.
-- À l'heure du drop, `main.js` retire l'écran d'attente sans recharger la page, et le bandeau `.announce` passe à « disponible ».
-- Voir le vrai site avant l'heure : ajouter `?apercu` à l'URL (mémorisé pour l'onglet).
-- En local (`localhost`), l'écran d'attente est ignoré pour pouvoir travailler ; ajouter `?attente` pour le tester.
-- Après le drop : retirer l'écran d'attente (bloc `.standby`, styles et code associés, attributs `data-standby`) dans une PR de nettoyage.
+- Inspirée des marques de montagne : fond clair, grandes photos bord à bord, paysages et produit en alternance, peu de texte, pas d'effets.
+- Paysages en couleur, un peu désaturés (`.scape`) ; produit en noir et blanc (`.bw`). Rouge de la marque en accent discret (`--red`).
+- Ne pas copier un site existant (logo, textes, mise en page à l'identique) ; pas de faux montages du bonnet dans un paysage.
+- Éviter de répéter une même photo sur une page.
 
 ## Lancer en local
 
@@ -70,7 +69,7 @@ Puis http://localhost:8000. Après un déplacement de fichiers, recharger sans c
 - Noms de fichiers : anglais, minuscules, kebab-case. Photos : `assets/img/products/<produit>/<produit>-<description>.jpeg`.
 - Chemins relatifs sans `/` initial (`assets/css/main.css`).
 - Tout le CSS dans `main.css` ; pas de `<style>` ni d'attribut `style` dans les pages.
-- Les liens vers `main.css`, `main.js` et `drop.js` portent un numéro de version (`?v=2.0.4`) : le changer dans les 5 pages à chaque modification de ces fichiers, sinon navigateurs et Cloudflare peuvent servir l'ancienne version jusqu'à 10 min.
+- Les liens vers `main.css` et `main.js` portent un numéro de version (`?v=3.0.0`) : le changer dans les 5 pages à chaque modification de ces fichiers, sinon navigateurs et Cloudflare peuvent servir l'ancienne version jusqu'à 10 min.
 - JS : un seul `main.js`, sans dépendance ; tout bloc propre à une page commence par vérifier que ses éléments existent.
 - En-tête et pied de page sont copiés dans chaque page : toute modification doit être reportée dans les 5 pages.
 - Si une bibliothèque CDN devient nécessaire : version exacte, jamais `latest`.
@@ -105,7 +104,7 @@ Puis http://localhost:8000. Après un déplacement de fichiers, recharger sans c
 - `emblem.png` a été extrait du visuel « Identité de marque » (traits rouges retirés) : le remplacer par le fichier source (SVG) dès que possible.
 - Identité : étoile = « Shine like a star », cœur = « Live with your heart », Gus = surnom d'Augustin, &Co = « compagnie » (toutes les personnes qui ont participé). Couleur d'accent des visuels : rouge. Le ® ne s'affiche que si la marque est déposée (non confirmé).
 - Les films de campagne viennent d'Instagram (recompressés, carton final coupé, bande-son retirée car la musique Instagram n'est pas utilisable sur le site) : à remplacer par les fichiers originaux du créateur. Fichiers bruts à déposer dans `assets/_inbox/` (ignoré par Git et non publié).
-- Sur mobile (écran en hauteur), le film d'accueil remplit l'écran, recadré au centre : une version verticale fournie par le créateur serait plus nette.
-- Photos non redimensionnées (ni WebP ni `srcset`).
+- Paysages 5717 et 5718 fournis en petit format : demander les originaux. Aucune photo du bonnet en montagne pour l'instant.
+- Pas de WebP (seulement JPEG + `srcset`).
 - Polices chargées depuis Google Fonts (adresse IP transmise à Google) : les héberger sur le site serait préférable pour le RGPD.
-- La meilleure photo de face du bonnet noir n'existe que sur la boutique Shopify.
+- Conditions de vente introuvables aux adresses habituelles de la boutique Shopify (`/policies/…`, 404 le 29 novembre 2026).
