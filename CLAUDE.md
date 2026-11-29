@@ -17,7 +17,7 @@ En ligne : https://gus-and-co.com · Instagram : https://www.instagram.com/gusan
 
 - HTML / CSS / JS natifs, **sans build ni npm**.
 - Aucune bibliothèque JS : `assets/js/main.js` gère l'en-tête de l'accueil, les apparitions, le film, le sélecteur de coloris et la visionneuse photo.
-- Google Fonts : Playfair Display (titres) et Space Grotesk (texte, infos), les polices d'origine du site. Logo : image `assets/img/brand/logo-wordmark.png` (à empattements).
+- Google Fonts : Playfair Display (titres) et Space Grotesk (texte, infos), les polices d'origine du site. Logo : `assets/img/brand/logo-wordmark.svg` (à empattements).
 
 ## Structure
 
@@ -27,9 +27,11 @@ produits.html                  Bonnets (bandeau paysage + 2 coloris)
 product-bonnet.html            Fiche produit (galerie par coloris, panneau fixe, détails dépliables)
 histoire.html                  Manifeste d'Augustin + sens de l'emblème et du nom
 mentions-legales.html          Mentions légales (obligatoires)
+404.html                       Page introuvable (chemins depuis la racine `/`)
+sitemap.xml                    Pages à indexer, à compléter à chaque nouvelle page
 assets/css/main.css            Styles partagés (variables de thème dans :root)
 assets/js/main.js              JS partagé : chaque bloc vérifie que ses éléments existent
-assets/img/brand/              Logo, emblème étoile + cœur, favicon
+assets/img/brand/              Logo (SVG, PNG pour les données structurées), emblème, icônes
 assets/img/landscapes/         Paysages de montagne, <nom>-<largeur>.jpg
 assets/img/products/<produit>/ Photos produit, plus une variante -640 pour srcset
 assets/img/og-cover.jpg        Image de partage réseaux sociaux (1200×630)
@@ -67,11 +69,11 @@ Puis http://localhost:8000. Après un déplacement de fichiers, recharger sans c
 ## Conventions
 
 - Noms de fichiers : anglais, minuscules, kebab-case. Photos : `assets/img/products/<produit>/<produit>-<description>.jpeg`.
-- Chemins relatifs sans `/` initial (`assets/css/main.css`).
+- Chemins relatifs sans `/` initial (`assets/css/main.css`), sauf dans `404.html`, servie à n'importe quelle adresse.
 - Tout le CSS dans `main.css` ; pas de `<style>` ni d'attribut `style` dans les pages.
-- Les liens vers `main.css` et `main.js` portent un numéro de version (`?v=3.0.0`) : le changer dans les 5 pages à chaque modification de ces fichiers, sinon navigateurs et Cloudflare peuvent servir l'ancienne version jusqu'à 10 min.
+- Les liens vers `main.css` et `main.js` portent un numéro de version (`?v=3.0.1`) : le changer dans les 6 pages (404 comprise) à chaque modification de ces fichiers, sinon navigateurs et Cloudflare peuvent servir l'ancienne version jusqu'à 10 min.
 - JS : un seul `main.js`, sans dépendance ; tout bloc propre à une page commence par vérifier que ses éléments existent.
-- En-tête et pied de page sont copiés dans chaque page : toute modification doit être reportée dans les 5 pages.
+- En-tête et pied de page sont copiés dans chaque page : toute modification doit être reportée dans les 6 pages.
 - Si une bibliothèque CDN devient nécessaire : version exacte, jamais `latest`.
 - Textes : courts et factuels, sans formules creuses (« Pas X. Pas Y. Z. ») ; ne jamais inventer un fait (matière, délai, origine).
 - Un fait inconnu s'écrit `<mark class="todo">[À compléter : …]</mark>` (surligné en jaune). **Aucune page contenant `class="todo"` ne part en production** : vérifier avec `grep -rn 'class="todo"' *.html`.
